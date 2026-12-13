@@ -48,6 +48,12 @@ effect on the chain.
 
 ## Run it on QNX OS 8.0
 
+* **QNX version:** QNX OS 8.0, built with QNX SDP 8.0.
+* **Toolchain:** `q++` from QNX SDP 8.0 (`-Vgcc_ntox86_64_cxx`,
+  `-std=gnu++17`), driven by `make`.
+* **Target:** an x86_64 virtual machine created with the QNX Toolkit for
+  VS Code. No special hardware is needed.
+
 Build with the QNX SDP 8.0 environment loaded (`QNX_HOST` set):
 
 ```
