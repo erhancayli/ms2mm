@@ -59,7 +59,7 @@ GuardConfig guard_config(const ReactionBudget& b);
 // Speed governor limits (braking equals the deceleration a of the equation).
 GovernorLimits governor(const GuardConfig& g);
 
-// The worked example of Wang et al. (arXiv:2607.22877, Sec. 4.2): T_r = 0.2 s,
+// The worked example of Wang et al. (arXiv:2607.22877v5, Sec. 4.1): T_r = 0.2 s,
 // a = 2.0 m/s^2, C + Z_d + Z_r = 0.33 m; with v_h = 1.6 m/s and v_r = 1.0 m/s
 // it gives S_p = 1.90 m.
 SsmParams worked_example_params();

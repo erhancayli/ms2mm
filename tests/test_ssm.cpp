@@ -13,7 +13,7 @@
 using namespace ms2mm;
 
 TEST_CASE(worked_example_gives_1_90_m) {
-    // Wang et al., arXiv:2607.22877, Sec. 4.2: v_h = 1.6, v_r = 1.0, a = 2.0,
+    // Wang et al., arXiv:2607.22877v5, Sec. 4.1: v_h = 1.6, v_r = 1.0, a = 2.0,
     // T_r = 0.2, C + Z_d + Z_r = 0.33  ->  S_p = 1.90 m.
     const SsmParams p = cell::worked_example_params();
     CHECK(ssm_params_valid(p));

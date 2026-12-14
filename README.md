@@ -136,7 +136,7 @@ make preview     # the panel without a target: build/host/panel_preview, then
 
 Key tests:
 
-* The worked example of Wang et al. (arXiv:2607.22877, Sec. 4.2) gives
+* The worked example of Wang et al. (arXiv:2607.22877v5, Sec. 4.1) gives
   S_p = 1.90 m.
 * All three branches of the ISO 13855 rule.
 * Inverting the equation (largest allowed speed) is exact over a grid.
@@ -179,7 +179,7 @@ Key tests:
   Architecture for Human-Robot Collaboration," arXiv:2103.01818 (2021).
 * Y. Wang et al., "Towards Trustworthy Physical Intelligence: From Theory to
   Practice Across Life Cycle," arXiv:2607.22877 (2026). The worked example in
-  Sec. 4.2 is used as a unit test.
+  Sec. 4.1 (version 5) is used as a unit test.
 * L. M. Amaya-Mejía, N. Duque-Suárez, D. Jaramillo-Ramírez, C. Martinez,
   "Vision-Based Safety System for Barrierless Human-Robot Collaboration,"
   arXiv:2208.02010 (2022).

@@ -57,7 +57,7 @@ int run_selftest(bool verbose) {
     Tally t;
     char buf[160];
 
-    // 1. Worked example (Wang et al., arXiv:2607.22877, Sec. 4.2).
+    // 1. Worked example (Wang et al., arXiv:2607.22877v5, Sec. 4.1).
     const double sp = separation_with_person_speed(1.6, 1.0, 1.0, cell::worked_example_params()).s_p;
     std::snprintf(buf, sizeof buf, "S_p = %.2f m (expected 1.90 m)", sp);
     t.check(std::fabs(sp - 1.90) < 1e-9, "worked example of the separation equation", buf);
